@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Web App Ultimate 🚀</title>
+    <!-- 🔗 Menghubungkan CSS sesuai Step 3 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Mini Web App Ultimate 🚀</h1>
+
+    <!-- SECTION NAMA -->
+    <div class="section">
+        <h2>👤 Masukkan Nama</h2>
+        <div class="input-group">
+            <input type="text" id="namaInput" placeholder="Ketik nama kamu...">
+            <button onclick="tampilkanNama()">Tampilkan</button>
+        </div>
+        <p id="hasilNama"></p>
+    </div>
+
+    <!-- SECTION HOBI -->
+    <div class="section">
+        <h2>🎨 Daftar Hobi</h2>
+        <div class="input-group">
+            <input type="text" id="hobiInput" placeholder="Contoh: Coding, Musik...">
+            <button onclick="tambahHobi()">Tambah</button>
+            <button class="delete-btn" onclick="hapusSemuaHobi()">Hapus Semua</button>
+        </div>
+        <ul id="listHobi"></ul>
+    </div>
+
+    <!-- SECTION API USER -->
+    <div class="section">
+        <h2>🌐 Data User (API)</h2>
+        <div class="input-group">
+            <input type="text" id="searchInput" placeholder="Cari nama user...">
+            <button onclick="ambilData()">Refresh</button>
+        </div>
+        <p id="loading">Memuat data...</p>
+        <p id="error"></p>
+        <p id="notFound"></p>
+        <ul id="dataUser"></ul>
+    </div>
+</div>
+
+<!-- 🔗 Menghubungkan JS sebelum tutup body sesuai Step 5 -->
+<script src="script.js"></script>
+</body>
+</html>
